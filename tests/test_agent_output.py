@@ -38,8 +38,8 @@ def _noop(name="noop"):
         "provider": {
             "type": "python",
             "module": "os.path",
-            "func": "basename",
-            "arguments": {"p": "/a/target"},
+            "func": "relpath",
+            "arguments": {"path": "/a/target", "start": "/a"},
         },
     }
 

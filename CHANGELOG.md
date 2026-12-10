@@ -4,6 +4,12 @@
 
 [Unreleased]: https://github.com/chaostoolkit/chaostoolkit/compare/1.21.4...HEAD
 
+### Added
+
+* Python 3.15 support: it is tested in CI and listed in the package
+  classifiers. The agent output tests no longer call `os.path.basename`
+  with a keyword argument, which Python 3.15 made positional-only.
+
 ## [1.21.4][] - 2026-10-05
 
 [1.21.4]: https://github.com/chaostoolkit/chaostoolkit/compare/1.21.3...1.21.4
